@@ -1,0 +1,56 @@
+[
+  {
+    "frames": 1632,
+    "surface": [
+      720,
+      960
+    ],
+    "viewport": [
+      1280,
+      800
+    ],
+    "rect": [
+      340,
+      0,
+      600,
+      800
+    ],
+    "audio": "running"
+  },
+  {
+    "frames": 2733,
+    "surface": [
+      720,
+      960
+    ],
+    "viewport": [
+      640,
+      480
+    ],
+    "rect": [
+      140,
+      0,
+      360,
+      480
+    ],
+    "audio": "running"
+  },
+  {
+    "frames": 3329,
+    "surface": [
+      720,
+      960
+    ],
+    "viewport": [
+      720,
+      960
+    ],
+    "rect": [
+      0,
+      0,
+      720,
+      960
+    ],
+    "audio": "running"
+  }
+]

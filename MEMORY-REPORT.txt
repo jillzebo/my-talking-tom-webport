@@ -1,0 +1,32 @@
+MAIN GAME MEMORY / PERFORMANCE - December 7, 2026
+Chrome 158.0.8127.108, Ryzen 5 7600X, RTX 3070 / ANGLE D3D11, Windows.
+System RAM 33,460,957,184 bytes. 720x960 tablet canvas; landscape resize checked.
+All memory values are decimal bytes. Real headless Chrome, empty browser cache.
+Main care: 624.429 active seconds, 100 inputs, 33815 advancing frames.
+Time-weighted host + dedicated GPU mean: 2,006,395,204.
+Same estimate during actual input windows: 2,005,311,534.
+Peak synchronized host + dedicated GPU: 2,048,811,008.
+More conservative mean host + ALL GPU committed: 2,039,128,951.
+More conservative synchronized peak: 2,090,450,944.
+Private committed allocation peak: 4,697,460,736; NOT resident RAM.
+Strict <=2,000,000,000 mean test passed: False.
+Full-session load/reload host peak: 1,911,537,664.
+Active-window mean FPS: 55.05.
+Last cumulative frame profile (includes loading/transitions): [frame profile] frames=34795 elapsed=634.099s fps=54.87 mean=18.22ms p50<=16.50ms p95<=31.75ms p99<=33.75ms max=1110.72ms over50ms=49 renderMean=11.33ms renderMax=1110.72ms.
+Consistent 60 FPS is not established.
+
+Method: own Chrome PIDs inventoried through CDP each second; summed resident
+working set and private commitment sampled nominally every 200 ms. Own-PID
+Windows GPU counters sampled about each second, starting before navigation.
+Time-weighted means and synchronized peaks use merged host/GPU sample times.
+Shared GPU memory overlaps host pages; adding all committed GPU memory above
+is deliberately conservative and may double-count. Shared host pages may also
+be counted more than once. Driver allocations are not fully observable; short
+spikes may fall between samples. These are finite test measurements, not a
+complete allocation cap or a guarantee on other hardware or untested scenes.
+WebAssembly logical heap size is not treated as total physical RAM.
+
+No game content or quality reduction: unchanged decoded asset SHA, original
+care actions and real game clock, main-only package preloader, independent
+lossless DEFLATE blocks with a fixed 512 KB decoder. Original recompiled native
+logic is optionally optimized by Binaryen -O2; the manifest records its identity.

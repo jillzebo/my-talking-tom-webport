@@ -1,0 +1,89 @@
+{
+  "mainGameOnly": true,
+  "activeSeconds": 624.429,
+  "inputs": 100,
+  "memory": {
+    "method": "Time-weighted step samples of own Chrome process group resident working set plus own-PID Windows GPU Process Memory counters. Interactive windows run from browser input start to 1.5 seconds after its completion; source game state is never injected.",
+    "activeCare": {
+      "seconds": 624.429,
+      "meanHostResidentBytes": 1846607216.6114001,
+      "meanDedicatedGPUBytes": 159787987.88181844,
+      "meanHostPlusDedicatedGPUBytes": 2006395204.4932187,
+      "meanHostPlusAllGPUCommittedBytes": 2039128950.6208072,
+      "peakHostResidentBytes": 1885188096.0,
+      "peakDedicatedGPUBytes": 168554496.0,
+      "peakSynchronizedHostPlusDedicatedGPUBytes": 2048811008.0,
+      "peakSynchronizedHostPlusAllGPUCommittedBytes": 2090450944.0,
+      "p50HostPlusDedicatedGPUBytes": 2006757376,
+      "p95HostPlusDedicatedGPUBytes": 2039562240
+    },
+    "duringInputs": {
+      "seconds": 265.048,
+      "meanHostResidentBytes": 1846272376.8873863,
+      "meanDedicatedGPUBytes": 159039157.33494312,
+      "meanHostPlusDedicatedGPUBytes": 2005311534.2223296,
+      "meanHostPlusAllGPUCommittedBytes": 2037279574.6417553,
+      "peakHostResidentBytes": 1884782592.0,
+      "peakDedicatedGPUBytes": 166899712.0,
+      "peakSynchronizedHostPlusDedicatedGPUBytes": 2048196608.0,
+      "peakSynchronizedHostPlusAllGPUCommittedBytes": 2090450944.0,
+      "p50HostPlusDedicatedGPUBytes": 2007728128,
+      "p95HostPlusDedicatedGPUBytes": 2040938496
+    },
+    "inputActions": 100,
+    "frameAdvance": 33815,
+    "failures": [],
+    "hostSampleCount": 3370,
+    "gpuSampleCount": 773,
+    "peakPrivateCommittedBytes": 4697460736.0,
+    "scope": "Main game only: living room, kitchen/feeding, toilet/washing/rinsing, bedroom/light/rest, wardrobe; no minigames."
+  },
+  "meanActiveFPS": 55.04709102235803,
+  "strictTwoBillionAveragePassed": false,
+  "wholePortComplete": false,
+  "parts": 16,
+  "audio": {
+    "samples": 4878336,
+    "sumSquares": 13897.50815230162,
+    "peak": 1,
+    "contextState": "running",
+    "sampleRate": 48000,
+    "start": 28303.294999998063,
+    "durationMs": 47649.5549999997,
+    "rms": 0.053374351823847754
+  },
+  "lifecycle": {
+    "active-begin": {
+      "phase": "active-main-care-start",
+      "wallTimeMs": 1796645500149,
+      "frames": 1306
+    },
+    "active-end": {
+      "phase": "active-main-care-end",
+      "wallTimeMs": 1796646124578,
+      "frames": 35679
+    },
+    "pause-proof": {
+      "paused": 1,
+      "frames": 36563
+    },
+    "reload-frame-proof": {
+      "ready": true,
+      "frames": 3645,
+      "persistence": {
+        "pending": false,
+        "dirty": false,
+        "lastCompleted": 1796646253500,
+        "error": null,
+        "timer": 94
+      },
+      "audio": "running"
+    }
+  },
+  "stableProgressRestored": {
+    "GameState.XP": true,
+    "GameState.FirstStartDateTime": true
+  },
+  "accountDatabaseUnchangedAfterReload": true,
+  "lastFrameProfile": "[frame profile] frames=34795 elapsed=634.099s fps=54.87 mean=18.22ms p50<=16.50ms p95<=31.75ms p99<=33.75ms max=1110.72ms over50ms=49 renderMean=11.33ms renderMax=1110.72ms"
+}

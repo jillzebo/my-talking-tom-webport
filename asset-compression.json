@@ -1,0 +1,13 @@
+{
+  "codec": "independent-raw-deflate",
+  "blockBytes": 65536,
+  "decoder": "zlib 1.2.13, SDK USE_ZLIB port, standalone fixed-memory WebAssembly",
+  "decoderMemoryBytes": 524288,
+  "decoderSha256": "026c6634d9af88a14ba39587f7340dc0c6626da64580ff10d27a7705b084c0ef",
+  "compressedBytes": 174609890,
+  "uncompressedBytes": 667134770,
+  "uncompressedSha256": "b82dafc95a31ae71f56c46187ac8b507aaac49790f45e804d83770600e56e836",
+  "originalGameWasmSha256": "866e7b6f4d6bc5802203dd0cd05546334c767d6dec52b2fc543233fd405b3747",
+  "runtimeOptimization": "Binaryen wasm-opt -O2, production compiler settings",
+  "optimizedRuntimeSha256": "ce7d71eaf86c052ba148f137160161efc6f535c90c47b57ac3140872684b366b"
+}

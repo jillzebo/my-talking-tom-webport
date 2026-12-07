@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "algorithm": "SHA-256",
+  "maxPartBytes": 20000000,
+  "credit": "port by jillzebo @ ubichi",
+  "creditRendering": "original Unity UI inside the game canvas",
+  "payloads": [
+    {
+      "name": "index.data",
+      "label": "original game assets",
+      "size": 174609890,
+      "parts": [
+        {
+          "index": 1,
+          "filename": "game-data.part001.bin",
+          "offset": 0,
+          "size": 20000000,
+          "sha256": "1391f15bc5a6d68ede84e77e128266f99fc6210d95c850ec6bbbbf1e1d9a02f3"
+        },
+        {
+          "index": 2,
+          "filename": "game-data.part002.bin",
+          "offset": 20000000,
+          "size": 20000000,
+          "sha256": "692ad7f5f5d7d38cba63ea83f93ecb02426adba36059c21bfb4abe9af2ce1df2"
+        },
+        {
+          "index": 3,
+          "filename": "game-data.part003.bin",
+          "offset": 40000000,
+          "size": 20000000,
+          "sha256": "2fbd863b25537cc8abfff131e0b1f32c280a3e005246d85e009d2d340e55b88f"
+        },
+        {
+          "index": 4,
+          "filename": "game-data.part004.bin",
+          "offset": 60000000,
+          "size": 20000000,
+          "sha256": "010ed8c2df44af1a6daa96d9a6d8245bd25dc07c65e0e80fcda2e1f677f5314e"
+        },
+        {
+          "index": 5,
+          "filename": "game-data.part005.bin",
+          "offset": 80000000,
+          "size": 20000000,
+          "sha256": "7737632aa8822d4bb89c368bc6f14946c323e12cad376dc17a2f8f4b2e772d7a"
+        },
+        {
+          "index": 6,
+          "filename": "game-data.part006.bin",
+          "offset": 100000000,
+          "size": 20000000,
+          "sha256": "0199df89a10791247b34c6aa69a6f3aa5471c82d365131b9fdd9b9835aee4bf9"
+        },
+        {
+          "index": 7,
+          "filename": "game-data.part007.bin",
+          "offset": 120000000,
+          "size": 20000000,
+          "sha256": "431dae238ec1ec124a49c25f7a930e60fb4c2f38fd3f34f2a6c4282f169c1034"
+        },
+        {
+          "index": 8,
+          "filename": "game-data.part008.bin",
+          "offset": 140000000,
+          "size": 20000000,
+          "sha256": "5b1abf8eb674f4b7b7f52eb179bb5655f528aa206115794f06ac0d877db47214"
+        },
+        {
+          "index": 9,
+          "filename": "game-data.part009.bin",
+          "offset": 160000000,
+          "size": 14609890,
+          "sha256": "1580e0daf6b70c9787dfc0dc11a5659937d9eef10bfb87f206c79073ef05c0e6"
+        }
+      ],
+      "sha256": "efc69a17c7515ca477e404c4e3132e2e59409cf88d830da167138f5f52de7388"
+    },
+    {
+      "name": "index.wasm",
+      "label": "original recompiled executable",
+      "size": 126241528,
+      "parts": [
+        {
+          "index": 1,
+          "filename": "game-code.part001.bin",
+          "offset": 0,
+          "size": 20000000,
+          "sha256": "adc968e0a385a923c05faafd0ed088a195aabe0348118cf87b8d5b135ec0811d"
+        },
+        {
+          "index": 2,
+          "filename": "game-code.part002.bin",
+          "offset": 20000000,
+          "size": 20000000,
+          "sha256": "dc4e4e532c9afa4d4d039e7e4246d41ebb7814b55a513afc7d80b0b545414458"
+        },
+        {
+          "index": 3,
+          "filename": "game-code.part003.bin",
+          "offset": 40000000,
+          "size": 20000000,
+          "sha256": "8ffcad4b3f55fc6b7ba3b864daf2e2e9bb51a0ee3043f5e63ff3be8f59057677"
+        },
+        {
+          "index": 4,
+          "filename": "game-code.part004.bin",
+          "offset": 60000000,
+          "size": 20000000,
+          "sha256": "3c072cf4a28c7081e88081db41cfc5b0d0fd0adad762e4ee9a6a5f555701665c"
+        },
+        {
+          "index": 5,
+          "filename": "game-code.part005.bin",
+          "offset": 80000000,
+          "size": 20000000,
+          "sha256": "a3d6a3c4728512f82badff78c6502f27edcecf1653a030f983244bf3498435c4"
+        },
+        {
+          "index": 6,
+          "filename": "game-code.part006.bin",
+          "offset": 100000000,
+          "size": 20000000,
+          "sha256": "33e44e9f931ad1d232b94e8d9eec826ca1cf7eaa91d861a193daa233dca6cb36"
+        },
+        {
+          "index": 7,
+          "filename": "game-code.part007.bin",
+          "offset": 120000000,
+          "size": 6241528,
+          "sha256": "84aaf32768ca1a29c71b564da454e7ca741dc2c0a0fba67cb9905a28061d3c9d"
+        }
+      ],
+      "sha256": "ce7d71eaf86c052ba148f137160161efc6f535c90c47b57ac3140872684b366b"
+    }
+  ],
+  "assetCompression": {
+    "codec": "independent-raw-deflate",
+    "blockBytes": 65536,
+    "decoder": "zlib 1.2.13, SDK USE_ZLIB port, standalone fixed-memory WebAssembly",
+    "decoderMemoryBytes": 524288,
+    "decoderSha256": "026c6634d9af88a14ba39587f7340dc0c6626da64580ff10d27a7705b084c0ef",
+    "compressedBytes": 174609890,
+    "uncompressedBytes": 667134770,
+    "uncompressedSha256": "b82dafc95a31ae71f56c46187ac8b507aaac49790f45e804d83770600e56e836",
+    "originalGameWasmSha256": "866e7b6f4d6bc5802203dd0cd05546334c767d6dec52b2fc543233fd405b3747",
+    "runtimeOptimization": "Binaryen wasm-opt -O2, production compiler settings",
+    "optimizedRuntimeSha256": "ce7d71eaf86c052ba148f137160161efc6f535c90c47b57ac3140872684b366b"
+  },
+  "preloadScript": {
+    "filename": "asset-preload.js",
+    "size": 860728,
+    "sha256": "223675450cf5eda5c29ab8145c144ec1dccced5535f275fbbbeb6f9989dffc4a"
+  }
+}

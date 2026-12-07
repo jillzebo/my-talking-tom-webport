@@ -1,0 +1,25 @@
+CURRENT UPDATE: See CURRENCY-MENU-TEST.txt and currency-menu-test.json.
+The report below records earlier main-game/memory tests, before the currency menu.
+
+Original Android Talking Tom 7.4.0.3055 browser development export.
+Main game only: living room/petting, kitchen/feeding, toilet/sponge/shower,
+bedroom/lamp/rest and wardrobe/return. 624.429 active seconds,
+100 input actions. Original menus and gameplay rendered; no state,
+score, reward or time injection. Feeding attempts can be refused when Tom is full.
+The 10-minute test used the same compiled game, assets and 720x960 surface before
+the final presentation-only resize correction. That shell change received a
+separate saved-game resize/input check; no game/asset bytes were changed by it.
+No page errors, stalled-frame detections or input-action errors in this test.
+Audio captured at 48000 Hz, nonzero RMS 0.05337.
+Pause/resume, touch path, browser reload, continued frames and resizing checked.
+Original XP and first-start progress restored after reload; account database
+unchanged: True. Save inventories included for inspection. Native Unity
+credit: port by jillzebo @ ubichi, bottom center, font size 16, no HTML overlay.
+All original decoded package bytes verified; numbered payloads: 16, <=20 MB
+each, sizes/order/SHA-256 in payload-manifest.json. Missing/corrupt data, code and
+preloader files tested: all six show recovery errors and block runtime startup.
+
+Whole port remains incomplete: historical random crashes are not all proven
+fixed; controller/all minigames/mobile-device coverage is not claimed. Online
+reward catalogue remains unavailable; offline/free IAP is unfinished. Consistent
+60 FPS and a strict total allocation limit are not established. See memory report.

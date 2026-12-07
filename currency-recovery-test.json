@@ -1,0 +1,82 @@
+{
+  "errors": [],
+  "creditArithmetic": [
+    {
+      "balance": 2147483647,
+      "amount": 1,
+      "actual": 2147483647
+    },
+    {
+      "balance": 2147483640,
+      "amount": 100,
+      "actual": 2147483647
+    },
+    {
+      "balance": 100,
+      "amount": 7,
+      "actual": 107
+    },
+    {
+      "balance": 100,
+      "amount": -20,
+      "actual": 80
+    },
+    {
+      "balance": -2147483648,
+      "amount": 2147483647,
+      "actual": -1
+    }
+  ],
+  "recovery": [
+    {
+      "before": [
+        -1,
+        -7
+      ],
+      "after": {
+        "coins": 0,
+        "gems": 0,
+        "ready": 1
+      }
+    },
+    {
+      "before": [
+        -2147483648,
+        -2147483648
+      ],
+      "after": {
+        "coins": 12345,
+        "gems": 678,
+        "ready": 1
+      }
+    },
+    {
+      "before": [
+        -2147483648,
+        -2147483648
+      ],
+      "after": {
+        "coins": 2147483647,
+        "gems": 2147483647,
+        "ready": 1
+      }
+    }
+  ],
+  "injection": {
+    "coinAccounts": 1,
+    "gemAccounts": 1
+  },
+  "restored": {
+    "coins": 12345,
+    "gems": 678,
+    "ready": 1
+  },
+  "style": {
+    "radius": "28px",
+    "background": "rgb(38, 34, 41)",
+    "font": "\"Google Sans Flex Rounded\", Arial, sans-serif"
+  },
+  "smallMenuFits": true,
+  "consoleWorks": true,
+  "passed": true
+}

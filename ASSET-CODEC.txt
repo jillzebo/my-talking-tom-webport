@@ -1,0 +1,33 @@
+Lossless package decoder for the My Talking Tom browser port
+
+This custom packaging adapter uses standard independent raw DEFLATE blocks.
+It is not a built-in AndroidRecomp or Emscripten LZ4 compression option. The
+SDK's original block filesystem retains its original file offsets, read-only
+semantics and two-entry cache. Only its block representation and decoder change.
+
+Original game WebAssembly is unchanged. The separate decoder has a fixed
+524,288-byte WebAssembly memory, no imports, no allocator calls into the game,
+and 64 KiB input/output buffers. It is instantiated on the main page only.
+Its module is embedded inside the SHA-256 verified asset-preload.js sidecar.
+The loader still assembles a single compressed asset buffer sequentially from
+verified parts, releasing each part after copying it into its final location.
+
+Decoder source: package_inflate.c. Codec: unmodified zlib 1.2.13 from the pinned
+Emscripten 3.1.50 USE_ZLIB port. The SDK verifies the downloaded port's SHA-512.
+See ZLIB-LICENSE.txt. No texture, audio or game-content reductions are applied.
+
+From D:\myportingtom in PowerShell, compile the helper:
+$env:EM_CONFIG='D:/myportingtom/tools/emsdk/.emscripten'
+& tools/emsdk/python/3.13.3_64bit/python.exe tools/emsdk/upstream/emscripten/emcc.py tools/asset-codec/package_inflate.c -Oz '-sUSE_ZLIB=1' '-sSTANDALONE_WASM=1' --no-entry '-sEXPORTED_FUNCTIONS=_package_input,_package_output,_package_inflate' '-sINITIAL_MEMORY=524288' '-sSTACK_SIZE=65536' -o tools/asset-codec/package_inflate.wasm
+
+Build the original AndroidRecomp project as documented in the workspace, then:
+node verify_lz4_assets.cjs
+python prepare_deflate_assets.py
+node verify_deflate_assets.cjs
+python package_browser.py --source work/experimental/deflate64-web --output browser-deflate-candidate
+python publish_browser.py --source browser-deflate-candidate --no-activate
+
+prepare_deflate_assets.py currently intentionally validates the selected game's
+known package layout and raw reference snapshot. If assets change, stop and
+regenerate/verify that reference; never bypass a byte-comparison failure.
+Run the real-browser main-care benchmark on the staged snapshot before promotion.

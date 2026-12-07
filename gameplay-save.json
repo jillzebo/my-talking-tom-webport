@@ -1,0 +1,511 @@
+{
+  "files": [
+    {
+      "path": "/persist/external/O7MiniGameStats.json",
+      "size": 272,
+      "sha256": "0b3dba2b87948fbb1a046ba4efee4c2811a02814a5619b57c544340c43718475"
+    },
+    {
+      "path": "/persist/external/il2cpp/Metadata/global-metadata.dat",
+      "size": 4227184,
+      "sha256": "644e158a19200da22811ccde527a3bf4a547085278b6d6b628e2f22407b21673"
+    },
+    {
+      "path": "/persist/external/il2cpp/Resources/mscorlib.dll-resources.dat",
+      "size": 337563,
+      "sha256": "c5baa176a5b72cd545266340e42102d393a5e43d38c95796bc828918bb95277f"
+    },
+    {
+      "path": "/persist/external/il2cpp/Resources/Castle.Core.dll-resources.dat",
+      "size": 644,
+      "sha256": "ab609e2ed341c50381520d7e36c098158dc6c445068b7c23e63a80467b05ce48"
+    },
+    {
+      "path": "/persist/external/il2cpp/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx",
+      "size": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+    },
+    {
+      "path": "/persist/external/il2cpp/etc/mono/4.5/Browsers/Compat.browser",
+      "size": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+    },
+    {
+      "path": "/persist/external/il2cpp/etc/mono/4.5/web.config",
+      "size": 18857,
+      "sha256": "15a2c7a9242bf54d3ccb3e07fa6d8f84ba8b303d8877243787a1103009941bdb"
+    },
+    {
+      "path": "/persist/external/il2cpp/etc/mono/4.5/machine.config",
+      "size": 34106,
+      "sha256": "ef9b9387168fd1dd6c996f96c134d9c44f8eb06f9587004bf997252a520182d6"
+    },
+    {
+      "path": "/persist/external/il2cpp/etc/mono/4.5/settings.map",
+      "size": 2622,
+      "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8"
+    },
+    {
+      "path": "/persist/external/il2cpp/etc/mono/4.0/Browsers/Compat.browser",
+      "size": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+    },
+    {
+      "path": "/persist/external/il2cpp/etc/mono/4.0/settings.map",
+      "size": 2622,
+      "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8"
+    },
+    {
+      "path": "/persist/external/il2cpp/etc/mono/4.0/machine.config",
+      "size": 33648,
+      "sha256": "6919d5af506aae0d93e91bd83418a81895a5554b9f54cf94aad20d025a4db664"
+    },
+    {
+      "path": "/persist/external/il2cpp/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx",
+      "size": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+    },
+    {
+      "path": "/persist/external/il2cpp/etc/mono/4.0/web.config",
+      "size": 18848,
+      "sha256": "f1a6416eeedd9d040387fd85dcf7d6e074b6644c6829d08be220ff9fc32efb31"
+    },
+    {
+      "path": "/persist/external/il2cpp/etc/mono/mconfig/config.xml",
+      "size": 25817,
+      "sha256": "0c56e34c69124510fa8c19e7b4c2ca6c1c4ff460ae19f798dd0ca035809e396d"
+    },
+    {
+      "path": "/persist/external/il2cpp/etc/mono/browscap.ini",
+      "size": 311984,
+      "sha256": "4ddd50f31fb968f30bedefc253a46dc3f2890192d05cdaa9e0a64a056eee807e"
+    },
+    {
+      "path": "/persist/external/il2cpp/etc/mono/config",
+      "size": 2771,
+      "sha256": "e40c630d20b350ae8a458729e28de18fc2f75a29332feafadc4f26bfd2ff1857"
+    },
+    {
+      "path": "/persist/external/il2cpp/etc/mono/2.0/Browsers/Compat.browser",
+      "size": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+    },
+    {
+      "path": "/persist/external/il2cpp/etc/mono/2.0/machine.config",
+      "size": 29116,
+      "sha256": "edc5bcf685d930a607bc097927260a3f9ac7f52dd809db68158298bfd934b7ce"
+    },
+    {
+      "path": "/persist/external/il2cpp/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx",
+      "size": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+    },
+    {
+      "path": "/persist/external/il2cpp/etc/mono/2.0/settings.map",
+      "size": 2622,
+      "sha256": "49c6160f9d54af4270a3b4e997fc4a8301f79b9e2070118fa46ddbcbbc44f9a2"
+    },
+    {
+      "path": "/persist/external/il2cpp/etc/mono/2.0/web.config",
+      "size": 11686,
+      "sha256": "3c1a76a5849074b437d297656a208a3bef6d84b982153542b9c797046c601dfc"
+    },
+    {
+      "path": "/persist/files/.outfit7/vca.db",
+      "size": 12288,
+      "sha256": "d0f9a81d2cfe16d0cc9cc54c5778ba3ebe1e47e0f581ffe3c2c73de40306e601"
+    },
+    {
+      "path": "/persist/java-preferences.bin",
+      "size": 6777,
+      "sha256": "25a6488682c0c73f6f2523b17149318a5f9187b1426e663de9ac33cefa948aa4"
+    }
+  ],
+  "preferences": [
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "GameState.SleepyDelta",
+      "type": "S",
+      "value": "1.5379999999999967"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "GameState.ToiletDelta",
+      "type": "S",
+      "value": "161.07599999999954"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "GameState.FoodDelta",
+      "type": "S",
+      "value": "169.40999999999991"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "GameState.FunDelta",
+      "type": "S",
+      "value": "127.64"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "GameState.PreviousCalculationDateTime",
+      "type": "S",
+      "value": "5251008447636137904"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "GameState.Sleeping",
+      "type": "I",
+      "value": "0"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "GameState.BedroomLightOn",
+      "type": "I",
+      "value": "1"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "GameState.SleepingMeterOnSleep",
+      "type": "I",
+      "value": "0"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "GameState.XP",
+      "type": "I",
+      "value": "875"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "GameState.FunMeter",
+      "type": "I",
+      "value": "109"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "GameState.ToiletMeter",
+      "type": "I",
+      "value": "68"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "GameState.FoodMeter",
+      "type": "I",
+      "value": "99"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "TomState.Fatness",
+      "type": "F",
+      "value": "1047233823"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "VcaAccount.TotalPurchased",
+      "type": "I",
+      "value": "0"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "MttAppSession.DailySession",
+      "type": "S",
+      "value": "5251008441199227904"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "PermissionManager.Permission.Microphone",
+      "type": "S",
+      "value": "%7B%22Id%22%3A%22Microphone%22%2C%20%22PermissionState%22%3A%222%22%2C%20%22PermissionRequestsLeft%22%3A%222147483646%22%7D"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "WebImageManagerUrls",
+      "type": "S",
+      "value": "Marko%2CSta%2CmcarJeLace%2CnInJ%2CePoje%2Cde%2ClVes%2CPreda%2Cl"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "DirtLogic.Dirt",
+      "type": "S",
+      "value": "%7B%22DirtStage%22%3A%221%22%2C%20%22NumOfFlies%22%3A%220%22%7D"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "DirtyTomLogic.LastPauseDateTime",
+      "type": "S",
+      "value": "5251008441199087904"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "LAST_STATE",
+      "type": "I",
+      "value": "4"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "AppSession.PauseTime",
+      "type": "S",
+      "value": "5251008441199077904"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "AppSession.StartTime",
+      "type": "S",
+      "value": "5251008441179027904"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "AppTiming.RunningTimes",
+      "type": "S",
+      "value": "%7B%22!start%22%3A20050000%2C%22!firstStart%22%3A3378510000%2C%22!appUpdate%22%3A3378510000%2C%22AppSession.session%22%3A20050000%7D"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "MicrophonePermissionDialogState.MicPermissionAskAgainSessionId",
+      "type": "I",
+      "value": "33"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "AppSession.SessionId",
+      "type": "I",
+      "value": "32"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "Screenmanager%20Fullscreen%20mode",
+      "type": "I",
+      "value": "4294967295"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "Screenmanager%20Resolution%20Height",
+      "type": "I",
+      "value": "960"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "Screenmanager%20Resolution%20Width",
+      "type": "I",
+      "value": "720"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "__UNITY_PLAYERPREFS_VERSION__",
+      "type": "I",
+      "value": "1"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "FirstBoostItemRoomBubbleController.BubbleShown",
+      "type": "I",
+      "value": "1"
+    },
+    {
+      "space": "com.androidrecomp.game.v2.playerprefs",
+      "key": "UpdateBannerManager.LastLanConnectivityTime",
+      "type": "S",
+      "value": "5251007973375347904"
+    },
+    {
+      "space": "com.androidrecomp.game.v2.playerprefs",
+      "key": "AppTiming.LastAppVersion",
+      "type": "S",
+      "value": "7.4.0.3055"
+    },
+    {
+      "space": "com.androidrecomp.game.v2.playerprefs",
+      "key": "AppTiming.AppUpdateTime",
+      "type": "S",
+      "value": "5251007973368557904"
+    },
+    {
+      "space": "com.androidrecomp.game.v2.playerprefs",
+      "key": "GameState.FirstStartDateTime",
+      "type": "S",
+      "value": "5251007973368557904"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "ChangeFurnitureInstructionSoftViewController.Done",
+      "type": "I",
+      "value": "1"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "ChangeWardrobeInstructionSoftViewController.Done",
+      "type": "I",
+      "value": "1"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "MiniGamePuzzlePlayCount",
+      "type": "I",
+      "value": "1"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "Puzzle.HighScore",
+      "type": "I",
+      "value": "0"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "PlayGamesToEarnCoinsInstructionSoftViewController.Done",
+      "type": "I",
+      "value": "1"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "Tutorial.Done",
+      "type": "I",
+      "value": "1"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "TomState.Name",
+      "type": "S",
+      "value": "SavedTom"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "UpdateBannerManager.LastLanConnectivityTime",
+      "type": "S",
+      "value": "5251007496680917904"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "AppTiming.LastAppVersion",
+      "type": "S",
+      "value": "7.4.0.3055"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "AppTiming.AppUpdateTime",
+      "type": "S",
+      "value": "5251007496674417904"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "GameState.FirstStartDateTime",
+      "type": "S",
+      "value": "5251007496674417904"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "ClickerGameVersion",
+      "type": "S",
+      "value": "None"
+    },
+    {
+      "space": "com.androidrecomp.game.v2.playerprefs",
+      "key": "__UNITY_PLAYERPREFS_VERSION__",
+      "type": "I",
+      "value": "1"
+    },
+    {
+      "space": "com.androidrecomp.game.v2.playerprefs",
+      "key": "Screenmanager%20Resolution%20Width",
+      "type": "I",
+      "value": "720"
+    },
+    {
+      "space": "com.androidrecomp.game.v2.playerprefs",
+      "key": "Screenmanager%20Resolution%20Height",
+      "type": "I",
+      "value": "960"
+    },
+    {
+      "space": "com.androidrecomp.game.v2.playerprefs",
+      "key": "Screenmanager%20Fullscreen%20mode",
+      "type": "I",
+      "value": "4294967295"
+    },
+    {
+      "space": "com.androidrecomp.game.v2.playerprefs",
+      "key": "AppTiming.RunningTimes",
+      "type": "S",
+      "value": "%7B%22!start%22%3A0%2C%22!firstStart%22%3A0%2C%22!appUpdate%22%3A0%7D"
+    },
+    {
+      "space": "com.androidrecomp.game.v2.playerprefs",
+      "key": "VcaAccount.TotalPurchased",
+      "type": "I",
+      "value": "0"
+    },
+    {
+      "space": "com.androidrecomp.game.v2.playerprefs",
+      "key": "MttAppSession.DailySession",
+      "type": "S",
+      "value": "5251007974739077904"
+    },
+    {
+      "space": "com.androidrecomp.game.v2.playerprefs",
+      "key": "GameState.PreviousCalculationDateTime",
+      "type": "S",
+      "value": "5251007974739077904"
+    },
+    {
+      "space": "com.androidrecomp.game.v2.playerprefs",
+      "key": "GameState.FunMeter",
+      "type": "I",
+      "value": "100"
+    },
+    {
+      "space": "com.androidrecomp.game.v2.playerprefs",
+      "key": "GameState.FoodMeter",
+      "type": "I",
+      "value": "100"
+    },
+    {
+      "space": "com.androidrecomp.game.v2.playerprefs",
+      "key": "GameState.ToiletMeter",
+      "type": "I",
+      "value": "100"
+    },
+    {
+      "space": "com.androidrecomp.game.v2.playerprefs",
+      "key": "GameState.SleepyMeter",
+      "type": "I",
+      "value": "100"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "SocialInstructionHelper.Done",
+      "type": "I",
+      "value": "1"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "LivingRoomController.GameButtonPressedSession",
+      "type": "I",
+      "value": "26"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "AddOnStock.AddOnItems.UnlockedNew",
+      "type": "S",
+      "value": "tom-fur-white%2Ctom-eyes-blue%2Ctom-headwear-cap-woollen-orange-blue%2Ctom-headwear-cap-woollen-orange-green%2Ctom-headwear-cap-woollen-yellow-blue%2Ctom-eyewear-glasses-nerdy%2Ctom-fur-flower-power%2Ctom-fur-football-uniform%2Cliving-chair-galactic%2Ctom-cloth-arty%2Ctom-eyes-red%2Ctom-headwear-hat-antlers%2Cliving-picture-galactic-poster"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "LevelUpHelper.LastLevel",
+      "type": "I",
+      "value": "6"
+    },
+    {
+      "space": "com.outfit7.mytalkingtomfree.v2.playerprefs",
+      "key": "GameState.SleepyMeter",
+      "type": "I",
+      "value": "0"
+    }
+  ],
+  "persistence": {
+    "pending": false,
+    "dirty": false,
+    "lastCompleted": 1796646122019,
+    "error": null,
+    "timer": 536
+  }
+}

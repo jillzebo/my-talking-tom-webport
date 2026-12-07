@@ -1,0 +1,70 @@
+{
+  "errors": [],
+  "fullscreenRemoved": true,
+  "initial": {
+    "coins": 575,
+    "gems": 1,
+    "status": 1,
+    "frames": 177
+  },
+  "invalidAmountsRejected": true,
+  "firstSet": {
+    "coins": 12345,
+    "gems": 678,
+    "status": 3,
+    "frames": 197
+  },
+  "zero": {
+    "coins": 0,
+    "gems": 0,
+    "status": 3,
+    "frames": 207
+  },
+  "maximum": {
+    "coins": 2147483647,
+    "gems": 2147483647,
+    "status": 3,
+    "frames": 218
+  },
+  "afterReload": {
+    "coins": 12345,
+    "gems": 678,
+    "status": 1,
+    "frames": 104
+  },
+  "savedOnReload": true,
+  "escapeClosesMenu": true,
+  "beforeSpending": {
+    "coins": 12345,
+    "gems": 678,
+    "status": 1,
+    "frames": 248
+  },
+  "afterSpending": {
+    "coins": 12333,
+    "gems": 678,
+    "status": 1,
+    "frames": 375
+  },
+  "coinsSpendable": true,
+  "beforeGemSpending": {
+    "coins": 12333,
+    "gems": 678,
+    "status": 1,
+    "frames": 552
+  },
+  "afterGemSpending": {
+    "coins": 12333,
+    "gems": 675,
+    "status": 1,
+    "frames": 616
+  },
+  "gemsSpendable": true,
+  "final": {
+    "coins": 12345,
+    "gems": 678,
+    "status": 3,
+    "frames": 671
+  },
+  "passed": true
+}

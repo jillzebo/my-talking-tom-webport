@@ -1,0 +1,23 @@
+[
+  {
+    "name": "index.data",
+    "bytes": 174609890,
+    "parts": 9,
+    "sha256": "efc69a17c7515ca477e404c4e3132e2e59409cf88d830da167138f5f52de7388",
+    "passed": true
+  },
+  {
+    "name": "index.wasm",
+    "bytes": 126241528,
+    "parts": 7,
+    "sha256": "ce7d71eaf86c052ba148f137160161efc6f535c90c47b57ac3140872684b366b",
+    "passed": true
+  },
+  {
+    "name": "asset-preload.js",
+    "bytes": 860728,
+    "sha256": "223675450cf5eda5c29ab8145c144ec1dccced5535f275fbbbeb6f9989dffc4a",
+    "kind": "runtime-script",
+    "passed": true
+  }
+]
