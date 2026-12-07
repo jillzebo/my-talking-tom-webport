@@ -1,8 +1,0 @@
-{
-  "passed": true,
-  "decodedBytes": 667134770,
-  "decodedSha256": "b82dafc95a31ae71f56c46187ac8b507aaac49790f45e804d83770600e56e836",
-  "compressedBytes": 174609890,
-  "decoderMemoryBytes": 524288,
-  "corruptBlockRejected": true
-}
