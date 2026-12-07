@@ -149,7 +149,7 @@
   },
   "preloadScript": {
     "filename": "asset-preload.js",
-    "size": 860728,
-    "sha256": "223675450cf5eda5c29ab8145c144ec1dccced5535f275fbbbeb6f9989dffc4a"
+    "size": 839579,
+    "sha256": "4225847d4a2609ba1467ff183885a5017a8c1f7f5c10989360f730cace60e248"
   }
 }

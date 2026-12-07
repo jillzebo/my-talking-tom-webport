@@ -1,0 +1,2 @@
+asset-preload.js text eol=lf
+parts/*.bin -text
